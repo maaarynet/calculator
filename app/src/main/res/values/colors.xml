@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calculator_background">#FF000000</color>
+    <color name="display_text_color">#FFFFFFFF</color>
+
+    <color name="btn_number_background">#333333</color>
+    <color name="btn_number_text">#FFFFFFFF</color>
+
+    <color name="btn_operator_background">#FF9F0A</color>
+    <color name="btn_operator_text">#FFFFFFFF</color>
+
+    <color name="btn_action_background">#A5A5A5</color>
+    <color name="btn_action_text">#FF000000</color>
+</resources>

@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/calculator_background"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tv_input_view"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:gravity="end"
+        android:textColor="@color/display_text_color"
+        android:textSize="64sp"
+        android:fontFamily="sans-serif-light"
+        app:layout_constraintBottom_toTopOf="@+id/tv_result"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="7+6" />
+
+    <TextView
+        android:id="@+id/tv_result"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="32dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="end"
+        android:textColor="@color/display_text_color"
+        android:textSize="48sp"
+        app:layout_constraintBottom_toTopOf="@+id/buttons_layout"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:text="13" />
+
+    <LinearLayout
+        android:id="@+id/buttons_layout"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:orientation="vertical"
+        android:padding="8dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/guideline">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_ac"
+                style="@style/ActionButton"
+                android:text="AC" />
+
+            <TextView
+                android:id="@+id/btn_open_brackets"
+                style="@style/ActionButton"
+                android:text="(" />
+
+            <TextView
+                android:id="@+id/btn_close_brackets"
+                style="@style/ActionButton"
+                android:text=")" />
+
+            <TextView
+                android:id="@+id/btn_divide"
+                style="@style/OperatorButton"
+                android:text="/" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_seven"
+                style="@style/NumberButton"
+                android:text="7" />
+
+            <TextView
+                android:id="@+id/btn_eight"
+                style="@style/NumberButton"
+                android:text="8" />
+
+            <TextView
+                android:id="@+id/btn_nine"
+                style="@style/NumberButton"
+                android:text="9" />
+
+            <TextView
+                android:id="@+id/btn_multiple"
+                style="@style/OperatorButton"
+                android:text="*" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_four"
+                style="@style/NumberButton"
+                android:text="4" />
+
+            <TextView
+                android:id="@+id/btn_five"
+                style="@style/NumberButton"
+                android:text="5" />
+
+            <TextView
+                android:id="@+id/btn_six"
+                style="@style/NumberButton"
+                android:text="6" />
+
+            <TextView
+                android:id="@+id/btn_plus"
+                style="@style/OperatorButton"
+                android:text="+" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_one"
+                style="@style/NumberButton"
+                android:text="1" />
+
+            <TextView
+                android:id="@+id/btn_two"
+                style="@style/NumberButton"
+                android:text="2" />
+
+            <TextView
+                android:id="@+id/btn_three"
+                style="@style/NumberButton"
+                android:text="3" />
+
+            <TextView
+                android:id="@+id/btn_minus"
+                style="@style/OperatorButton"
+                android:text="-" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/btn_dot"
+                style="@style/NumberButton"
+                android:text="." />
+
+            <TextView
+                android:id="@+id/btn_zero"
+                style="@style/NumberButton"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/btn_delete_last"
+                style="@style/NumberButton"
+                android:text="⌫" />
+
+            <TextView
+                android:id="@+id/btn_equals"
+                style="@style/OperatorButton"
+                android:text="=" />
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.4" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
